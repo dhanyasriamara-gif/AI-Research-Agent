@@ -188,3 +188,7 @@
 
 # 
 
+
+## 📸 Application Screenshot
+
+![AI Research Agent](research-agent-screenshot.png)

@@ -192,3 +192,31 @@
 ## 📸 Application Screenshot
 
 ![AI Research Agent](research-agent-screenshot.png)
+
+## 🧪 Example Runs
+
+The following research questions were tested using the AI Research Agent.
+
+### Example 1: Photosynthesis
+**Question:** What is photosynthesis?
+
+**Result:** The agent generated an explanation of photosynthesis and provided Wikipedia source links.
+
+### Example 2: Artificial Intelligence
+**Question:** What are the latest developments in artificial intelligence in 2026?
+
+**Result:** The agent gathered web and Wikipedia information and generated a structured answer with source citations.
+
+### Example 3: Antimicrobial Resistance
+**Question:** What are the causes, symptoms, diagnosis, and treatment of antimicrobial resistance?
+
+**Result:** The agent generated a research answer and displayed supporting source links.
+
+## 🛠️ Agent Architecture
+
+- **Web Search:** Uses Tavily to search the internet.
+- **Wikipedia Search:** Retrieves general background information from Wikipedia.
+- **Dynamic Tool Selection:** The AI model chooses which available tool to use.
+- **Agent Loop:** Examines tool results and can decide whether another search is needed.
+- **Step Limit:** Maximum of 5 tool-call steps per research request.
+- **Source Citations:** Final answers include numbered citations linked to retrieved sources.

@@ -1,4 +1,6 @@
+
 streamlit
 groq
 tavily-python
 python-dotenv
+wikipedia==1.4.0
